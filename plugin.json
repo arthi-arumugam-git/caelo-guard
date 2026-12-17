@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "caelo-guard",
+  "version": "1.0.0",
+  "description": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.",
+  "author": {
+    "name": "Irth Labs",
+    "url": "https://www.irthlabs.com",
+    "email": "arthi@caelo.sh"
+  },
+  "homepage": "https://caelo.sh",
+  "repository": "https://github.com/arthi-arumugam-git/caelo-guard",
+  "license": "MIT",
+  "keywords": [
+    "developer-tools",
+    "security",
+    "caelo",
+    "guard"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Caelo Guard",
+        "shortDescription": "Use existing Guard monitoring",
+        "longDescription": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.",
+        "developerName": "Irth Labs",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "brandColor": "#081A48",
+        "logo": "./assets/icon.png",
+        "websiteURL": "https://caelo.sh",
+        "supportURL": "https://github.com/arthi-arumugam-git/caelo-guard/issues",
+        "privacyPolicyURL": "https://www.irthlabs.com/privacy",
+        "termsOfServiceURL": "https://www.irthlabs.com/terms",
+        "defaultPrompt": [
+          "Set up Guard for this GitHub repository.",
+          "Check whether Guard compared this pull request.",
+          "Explain this Guard run and any new findings."
+        ]
+      }
+    }
+  }
+}

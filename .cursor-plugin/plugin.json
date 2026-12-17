@@ -1,0 +1,22 @@
+{
+  "name": "caelo-guard",
+  "version": "1.0.0",
+  "description": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.",
+  "author": {
+    "name": "Irth Labs",
+    "url": "https://www.irthlabs.com",
+    "email": "arthi@caelo.sh"
+  },
+  "homepage": "https://caelo.sh",
+  "repository": "https://github.com/arthi-arumugam-git/caelo-guard",
+  "license": "MIT",
+  "keywords": [
+    "developer-tools",
+    "security",
+    "caelo",
+    "guard"
+  ],
+  "displayName": "Caelo Guard",
+  "logo": "assets/icon.png",
+  "skills": "./skills/"
+}

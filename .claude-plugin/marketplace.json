@@ -1,0 +1,17 @@
+{
+  "name": "caelo-guard",
+  "owner": {
+    "name": "Irth Labs",
+    "url": "https://www.irthlabs.com",
+    "email": "arthi@caelo.sh"
+  },
+  "description": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.",
+  "plugins": [
+    {
+      "name": "caelo-guard",
+      "source": "./",
+      "description": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.",
+      "category": "security"
+    }
+  ]
+}
