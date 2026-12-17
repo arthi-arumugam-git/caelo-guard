@@ -1,5 +1,5 @@
 {
   "name": "caelo-guard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests."
 }

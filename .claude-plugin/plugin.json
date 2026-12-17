@@ -1,6 +1,6 @@
 {
   "name": "caelo-guard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.",
   "author": {
     "name": "Irth Labs",
@@ -16,7 +16,7 @@
     "caelo",
     "guard"
   ],
-  "displayName": "Caelo Guard",
+  "displayName": "Caelo",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/arthi-arumugam-git/caelo-guard#readme",
   "supportUrl": "https://github.com/arthi-arumugam-git/caelo-guard/issues",

@@ -1,8 +1,14 @@
-# Caelo Guard
+# Caelo
+
+**By Irth Labs**
+
+[Install Caelo](https://github.com/arthi-arumugam-git/caelo-plugins#readme) for scanning, Quick Fix and Guard together. [Choose a tier on caelo.sh](https://caelo.sh/#pricing). You only need one install.
+
+This repository keeps the original Guard integration available for existing installations. Skip the commands below if you already have the unified plugin.
 
 Set up Caelo Guard in GitHub Actions, check repository coverage and review evidence of new findings on pushes and pull requests.
 
-## Install
+## Compatibility install
 
 Use the command for your client. This is direct distribution from Irth Labs. Installation does not start a transaction. Review local permissions before enabling the plugin. Node.js 18 or newer and Git are required.
 
